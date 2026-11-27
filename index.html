@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Ventas</title>
+
+```
+<link rel="stylesheet" href="estilos.css">
+
+<!-- Google Charts -->
+<script src="https://www.gstatic.com/charts/loader.js"></script>
+
+<!-- D3.js -->
+<script src="https://d3js.org/d3.v7.min.js"></script>
+```
+
+</head>
+
+<body>
+
+```
+<header class="encabezado">
+    <div>
+        <h1>Dashboard de Ventas</h1>
+        <p>Análisis interactivo de ventas, ingresos y precios</p>
+    </div>
+
+    <button id="actualizarBtn">⟳ Actualizar datos</button>
+</header>
+
+<main class="contenedor">
+
+    <section class="resumen">
+        <article class="tarjeta">
+            <h3>Productos</h3>
+            <p id="totalProductos">3</p>
+        </article>
+
+        <article class="tarjeta">
+            <h3>Ventas totales</h3>
+            <p id="totalVentas">575</p>
+        </article>
+
+        <article class="tarjeta">
+            <h3>Ingresos totales</h3>
+            <p id="totalIngresos">$128,000</p>
+        </article>
+    </section>
+
+    <section class="panel">
+        <h2>Ventas mensuales por producto</h2>
+        <p>Comparación de las ventas registradas en enero y febrero.</p>
+        <div id="graficoGoogle" class="grafico"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Visualización multidimensional</h2>
+        <p>
+            Cada burbuja representa un producto en un mes.
+            El tamaño representa los ingresos y la posición permite
+            comparar las ventas.
+        </p>
+        <div id="graficoD3" class="grafico"></div>
+        <div id="tooltip" class="tooltip"></div>
+    </section>
+
+    <footer>
+        <p>Actividad de Herramientas de Visualización</p>
+        <p>Datos de enero y febrero</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+```
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+"name": "actividad-dashboard-ventas",
+"version": "1.0.0",
+"description": "Dashboard interactivo de ventas con JSON, Google Charts y D3.js",
+"main": "script.js",
+"scripts": {
+"start": "node server.js"
+},
+"dependencies": {
+"express": "^5.1.0"
+}
+}
